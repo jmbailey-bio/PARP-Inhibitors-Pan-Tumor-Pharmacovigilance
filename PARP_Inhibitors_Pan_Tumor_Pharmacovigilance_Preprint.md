@@ -1,7 +1,7 @@
 # Comparative Pharmacovigilance and FDA Label Alignment of PARP Inhibitors Across Solid Tumors
 
 **Author:** Jacob M. Bailey, Independent Researcher (ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772), jacob.michael.bailey@gmail.com)  
-**Date:** December 7, 2026  
+**Date:** December 7, 2026 | **DOI:** [10.5281/zenodo.24937843](https://doi.org/10.5281/zenodo.24937843)  
 **Repository:** [https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance](https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance)
 
 > **Academic Research Scope Note:** This retrospective study synthesizes publicly posted clinical-trial registries (ClinicalTrials.gov API v2), open pharmacovigilance and target-safety repositories (Open Targets Platform v4), and live FDA Structured Product Labeling XML documents (NIH DailyMed). It is prepared strictly for peer-reviewed scientific discourse and does not constitute clinical, prescribing, or patient medical advice.
