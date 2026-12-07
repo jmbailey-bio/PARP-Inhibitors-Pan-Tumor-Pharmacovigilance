@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts, or findings, please cite this work as below."
+type: software
+title: "Comparative Pharmacovigilance and FDA Label Alignment of PARP Inhibitors Across Solid Tumors"
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+date-released: "2026-12-07"
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/PARP-Inhibitors-Pan-Tumor-Pharmacovigilance"
+keywords:
+  - PARP inhibitors
+  - olaparib
+  - niraparib
+  - rucaparib
+  - talazoparib
+  - pharmacovigilance
+  - ClinicalTrials.gov
+  - Open Targets
+  - FDA FAERS
+  - DailyMed SPL
+  - venous thromboembolism
+  - myelodysplastic syndrome
+  - pneumonitis
+  - entity resolution
